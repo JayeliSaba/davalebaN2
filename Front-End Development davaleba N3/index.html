@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>E-Commerce</title>
+</head>
+<body>
+    <div class="container" id="wrapper">
+        <div id="cartWindow">
+            <h2>Cart</h2>
+
+            <hr>
+            <div id="addedProducts">
+                <div id="productNotFound">
+                    <p>Your cart is empty</p>
+                </div>
+                <div id="productFound">
+                    <div id="upper-productFound">
+                        <img src="assets/Sneakers.jpg" alt="Product Image"/>
+                        <p>Fall Limited Edition Sneakers</p>
+                        <p id="productPrice">1 X $125.00 $125.00</p>
+                        <button id="removeFromCart"><img src="assets/icon-delete.png" alt="Remove"></button>
+                    </div>
+                    <div id="lower-productFound">
+                        <button id="checkout">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="sidebar">
+            <button id="closeSidebar">X</button>
+            <nav>
+                <ul>
+                    <li>Collections</li>
+                    <li>Men</li>
+                    <li>Women</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </nav>
+        </div>
+        <header>
+            <div class="left">
+                <button id="menu-btn" class="menu-btn">
+                    <img src="assets/menu.png" alt="Menu">
+                </button>
+                <h1>sneakers</h1>
+            </div>
+            <div class="right">
+                <button id="cartBtn" class="icon-btn">
+                    <img src="assets/icon-cart.png" alt="Search" class="icon">
+                </button>
+                <img src="assets/avatar.png" class="avatar" alt="User profile">
+            </div>
+        </header>
+        <main>
+            <div class="product">
+                <img src="assets/Sneakers.jpg" alt="Product Image" class="productimg">
+                <div class="arrow left">&#10094;</div>
+                <div class="arrow right">&#10095;</div>
+            </div>
+            <div class="product-details">
+                <p class="brand">SNEAKER COMPANY</p>
+                <h2>Fall Limited Edition Sneakers</h2>
+                <p class="description">These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+                <div class="price">
+                    <div class ="current-price-container">
+                        <span class="current-price">$125.00</span>
+                        <span class="discount">50%</span>
+                    </div>
+                    <span class="original-price">$250.00</span>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="quantity-selector">
+                <button id="decrease"> - </button>
+                <input type="text" id="quantity" value="0" readonly>
+                <button id="increase"> + </button>
+            </div>
+            <button id="add-to-cart"> 
+                <img src="assets/icon-cart2.png" alt="Search" class="icon"> Add to Cart
+            </button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
